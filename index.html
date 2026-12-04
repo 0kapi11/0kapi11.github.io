@@ -1,47 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FWP ROBOTICS</title>
-    <link rel="stylesheet" href="styles.css"><!-- links to style sheet -->
-  </head>
-  <body>
-    <div class="container">
-      <div class="header">
- 	<div>FWP FTC ROBOTICS</div>
-<img src="https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/283882178_3113222605586151_1523617723925025848_n.jpg?stp=dst-jpg_tt6&cstp=mx548x548&ctp=s548x548&_nc_cat=108&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=XkoPLp8ciJwQ7kNvwFputOP&_nc_oc=Ado7UCOV7tU6X1tY1OxtoUNHUrVX9enICCyy5ODmjpuke0TmwlR3naWgAuoYpACePd8&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=KCjsvyRo5pTGHLpxGfaCCg&_nc_ss=7b289&oh=00_AQR4shR2zRks2jxyHDxiRhctllZLsJ-HEhQguXGhcRbt9Q&oe=6AE95A36" alt="robotics gear" width="80">
-</div>
-      <div class="sidebar">
-        <div>Process:</div>
-        <div>Lessons</div>
-        <div>Build</div>
-        <div>Test</div>
-        <div>Innovate</div>
-      </div>
-      <div class="nav"> 
-        <li><a href="eventsmembers/members.html">members</a></li>
-        <li><a href="eventsmembers/events.html">events</a></li>
-      
-      </div>
-      <div class="about">Description
-        <p>FIRST® (For Inspiration and Recognition of Science and Technology) was founded to inspire young people’s
-interest in science and technology. Since its founding, FIRST has grown to be the world’s leading youth-serving
-nonprofit advancing STEM education and has become a worldwide movement: inspiring innovation, building
-confidence, and preparing young people for the future.
-Our programs have a proven and lasting impact on learning, interest, and skill-building inside and outside of
-the classroom, and are only possible because of the FIRST volunteers, educators, mentors, and sponsors who
-tirelessly support our students as they build their future.
-Each year participants experience firsthand the inspiration that comes from joining a global community of
-people with the same mission, and the bonding that comes from working to solve the same shared challenge.
-FIRST students will go on a journey of discovery that merges the rigor of STEM learning with the fun and
-excitement of traditional sports.</p>
-      </div>
-      <div class="footer">
-        
-        <div>&copy;2026</div> 
-        <div>Privacy</div> 
-        <div>Follow us</div>
-</div>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buzzfeed Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <!-- Radio buttons for programmingLanguage -->
+    <p>What's your favorite club?</p>
+
+    <input type="radio" id="robotics" name="club">
+    <label for="robotics">robotics</label><br>
+
+    <input type="radio" id="dnd" name="club">
+    <label for="dnd">D&D</label><br>
+    
+    <input type="radio" id="musicaltheater" name="club">
+    <label for="musicaltheater">musical theater</label><br>
+
+    <input type="radio" id="drumline" name="club">
+    <label for="drumline">drumline</label><br>   
+
+    <p>Which workspace suits you best?</p>
+
+    <input type="radio" id="mancave" name="workspace">
+    <label for="mancave">mancave</label><br>
+
+    <input type="radio" id="studio" name="workspace">
+    <label for="studio">studio</label><br>
+
+    <input type="radio" id="garage" name="workspace">
+    <label for="garage">garage</label><br>
+
+    <input type="radio" id="pc" name="workspace">
+    <label for="pc">pc</label><br>
+
+    <p>Which animal do you find the most awesome?</p>
+
+    <input type="radio" id="Komododragon" name="animal">
+    <label for="Komododragon">Komodo Dragon</label><br>
+
+    <input type="radio" id="Okapi" name="animal">
+    <label for="Okapi">Okapi</label><br>    
+
+    <input type="radio" id="Whaleshark" name="animal">
+    <label for="Whaleshark">Whaleshark</label><br>
+
+    <input type="radio" id="Dolphin" name="animal">
+    <label for="Dolphin">Dolphin</label><br>
+
+    <p>Which is your favorite number?</p>
+
+    <input type="radio" id="seven" name="num">
+    <label for="seven">7</label><br>
+
+    <input type="radio" id="eight" name="num">
+    <label for="eight">8</label><br>
+
+    <input type="radio" id="four" name="num">
+    <label for="four">4</label><br>
+
+    <input type="radio" id="one" name="num">
+    <label for="one">1</label><br>
+    <br><br>
+<!-- switches on the occupation -->
+    <button onclick="getResults()" id="button">Get Results!</button>
+    <h1 id="job">you are</h1>
+    <img id="jobimage" src="" alt="" width="500">
+    <p id="jobdescription"></p>
+</body>
 </html>
